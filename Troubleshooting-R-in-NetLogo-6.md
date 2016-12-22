@@ -11,4 +11,13 @@ r:eval ".libPaths(\"C:/Users/Your Username/Documents/R/win-library/3.3\")"
 ```
 
 If you integrate with other R libraries, you may need to run this command before calling `require` or `library` on them.
+
+If you use the R Extension regularly and you want to have this command added automatically, create a file named ".Rprofile" in the NetLogo "app" subdirectory. The file's contents do the same thing as the NetLogo command, but will be run on the R environment each time it's initialized.
+
+```R
+invisible(.libPaths("C:/Users/Your Username/Documents/R/win-library/3.3"))
+```
+
+If there are other commands you would like run each time on startup, you can also add those to ".Rprofile".
+
 We hope to release a fix for this soon so that the R extension does this automatically!
