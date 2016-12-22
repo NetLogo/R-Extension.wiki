@@ -18,6 +18,6 @@ If you use the R Extension regularly and you want to have this command added aut
 invisible(.libPaths("C:/Users/Your Username/Documents/R/win-library/3.3"))
 ```
 
-If there are other commands you would like run each time on startup, you can also add those to ".Rprofile".
+If there are other R commands you would like run each time the R extension starts, you can also add those to ".Rprofile".
 
 We hope to release a fix for this soon so that the R extension does this automatically!
